@@ -1,0 +1,3 @@
+<!-- proposed by hai-mcp at 2026-11-16T17:23:31+0100 — not canonical until hai_accept_next_step -->
+
+Fächeransicht/Fokus (Schritt 3) bleibt geparkt, bis der Bilanztest wieder grün ist (§6). Als nächstes: Modell reparieren gegen den neuen Grenzwert In-Sample MAE ≤ 12,0 Pp (Ist 14,4, Median 9,9/P90 36,3 innerhalb Grenzwert). Ansatz laut docs/grenzwerte.md (B1/B2-Baselines und Analyse stehen dort): Rate-Modell schärfen, z. B. farbabhängige oder gap-abhängige Raten statt einer Median-Rate je Container+Farbe, ohne A1-A5 zu verletzen. Kein Grenzwert-Locking rückwärts: das Ziel ist das Modell, nicht der Test. Owner-Entscheid nötig: Reparatur-Ansatz (Vorschlag in grenzwerte.md weiterarbeiten) und danach Reihenfolge Modell-Reparatur vor Fächeransicht bestätigen.
